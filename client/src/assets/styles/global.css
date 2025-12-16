@@ -1,0 +1,202 @@
+/* General Reset */
+body, h1, h2, h3, p, ul, li {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  background-color: #fff;
+  overflow-x: hidden;
+}
+
+/* --- Header Styles --- */
+header {
+  background-color: #fff;
+  padding: 15px 50px 15px 40px; 
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+  display: flex;
+  align-items: center;
+  justify-content: flex-start; 
+  gap: 60px; 
+  width: 100%;
+  flex-wrap: wrap;
+  position: sticky; /* Optional: Makes navbar stick to top */
+  top: 0;
+  z-index: 1000;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  height: 80px; 
+  width: auto;
+  margin-right: 20px;
+}
+
+.university-details {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.uni-name {
+  color: #8B0000; /* Dark Red */
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.sub-name {
+  color: #004080; /* Dark Blue */
+  font-size: 20px;
+  font-weight: 700;
+  margin: 4px 0;
+}
+
+/* Navigation */
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px; 
+  align-items: center;
+}
+
+nav a {
+  text-decoration: none;
+  color: #333;
+  font-size: 16px;
+  font-weight: 500;
+  transition: color 0.3s;
+  white-space: nowrap; 
+  cursor: pointer; /* Added cursor pointer */
+}
+
+nav a:hover {
+  color: #8B0000;
+}
+
+/* Button Style */
+.login-btn {
+  background-color: #8B0000;
+  color: white !important;
+  padding: 10px 30px;
+  border-radius: 50px; 
+  font-weight: 600;
+  box-shadow: 0 4px 6px rgba(139, 0, 0, 0.2);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s;
+}
+
+.login-btn:hover {
+  background-color: #660000 !important;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(139, 0, 0, 0.3);
+}
+
+/* ... previous css ... */
+
+/* --- Hero Section --- */
+.hero {
+  position: relative;
+  width: 100%;
+  height: 500px;
+  background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('../images/college.jpg'); 
+  background-size: cover;
+  background-position: center;
+  
+  /* --- FLEXBOX SETTINGS --- */
+  display: flex;
+  justify-content: flex-start; /* Aligns text to the Left */
+  align-items: flex-end;       /* Aligns text to the Bottom */
+  
+  /* --- SPACING --- */
+  padding-left: 5%;            /* Space from the left wall */
+  padding-bottom: 60px;        /* Space from the bottom floor */
+}
+.hero-text {
+  color: #fff;
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.2;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+  max-width: 600px;
+  position: relative; 
+  z-index: 10; 
+}
+/* ... rest of css ... */
+
+/* --- Content Sections --- */
+.content {
+  padding: 40px 20px;
+  text-align: center;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.content h2 {
+  color: #660000; 
+  font-size: 32px;
+  margin-bottom: 25px;
+  font-weight: 700;
+}
+
+.content p {
+  font-size: 18px;
+  line-height: 1.6;
+  color: #333;
+  text-align: justify;
+  text-align-last: center; 
+}
+
+/* Helper class */
+.section-spacer {
+  padding-top: 60px; 
+}
+
+/* --- Footer --- */
+footer {
+  border-top: 1px solid #ddd;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  color: #555;
+  margin-top: 60px;
+  background-color: #f9f9f9;
+}
+
+.footer-links {
+  display: flex;
+  gap: 20px;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: #555;
+}
+
+/* Responsive */
+@media (max-width: 1100px) {
+  header {
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+    gap: 20px;
+  }
+  .header-left {
+    flex-direction: column;
+  }
+  .logo {
+    margin-right: 0;
+    margin-bottom: 15px;
+  }
+  .university-details {
+    margin-bottom: 15px;
+  }
+}

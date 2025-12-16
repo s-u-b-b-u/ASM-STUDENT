@@ -1,0 +1,14 @@
+/* src/assets/styles/student.css */
+
+/* 1. Global Variables & Resets */
+@import './student/variables.css';
+
+/* 2. Shared Layout & Navbar */
+@import './student/navbar.css';
+
+/* 3. Page Specific Styles */
+@import './student/home.css';
+@import './student/profile.css';
+@import './student/explore.css';
+@import './student/chats.css';
+@import './student/network.css';

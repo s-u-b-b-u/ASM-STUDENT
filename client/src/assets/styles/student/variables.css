@@ -1,0 +1,27 @@
+/* src/assets/styles/student/variables.css */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+:root {
+  --primary-color: #5a1a1a; /* Dark Red/Brown */
+  --secondary-color: #f9f7f1; /* Light Beige background */
+  --text-dark: #333333;
+  --text-light: #666666;
+  --white: #ffffff;
+  --border-color: #e0e0e0;
+  --accent-red: #d9534f; /* Brighter red */
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--secondary-color);
+}
+
+/* --- Geometric Background Pattern --- */
+.student-portal-bg {
+    background-color: var(--secondary-color);
+    background-image:  linear-gradient(#e8e4da 1px, transparent 1px), linear-gradient(to right, #e8e4da 1px, transparent 1px);
+    background-size: 40px 40px;
+    min-height: 100vh;
+}
